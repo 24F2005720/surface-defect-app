@@ -1,0 +1,12 @@
+{
+  "arch": "fpn",
+  "encoder": "tu-convnextv2_tiny.fcmae_ft_in22k_in1k",
+  "name": "exp2_model3_fpn_convnextv2_tiny",
+  "setting": {
+    "mask": [0.5, 0.3, 0.4, 0.4],
+    "strict": [0.8, 0.8, 0.5, 0.7],
+    "area": [100, 100, 200, 400],
+    "img": [0.0, 0.0, 0.3, 0.0]
+  },
+  "val_score": 0.7600725601175874
+}
